@@ -1,0 +1,2 @@
+Sum: 5050.0
+Highest Value: 100.0
